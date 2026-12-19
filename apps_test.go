@@ -6,9 +6,9 @@ import (
 	"time"
 
 	protobuf "github.com/aperturerobotics/protobuf-go-lite"
-	"github.com/paralin/go-steam/protocol"
-	steampb "github.com/paralin/go-steam/protocol/protobuf"
-	"github.com/paralin/go-steam/protocol/steamlang"
+	"github.com/marceloarc/go-steam/protocol"
+	steampb "github.com/marceloarc/go-steam/protocol/protobuf"
+	"github.com/marceloarc/go-steam/protocol/steamlang"
 )
 
 // TestProductInfoCollectsParts returns every part of a split answer, and

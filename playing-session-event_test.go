@@ -4,9 +4,9 @@ import (
 	"bytes"
 	"testing"
 
-	"github.com/paralin/go-steam/protocol"
-	"github.com/paralin/go-steam/protocol/protobuf"
-	"github.com/paralin/go-steam/protocol/steamlang"
+	"github.com/marceloarc/go-steam/protocol"
+	"github.com/marceloarc/go-steam/protocol/protobuf"
+	"github.com/marceloarc/go-steam/protocol/steamlang"
 )
 
 // TestPlayingSessionStateEvents preserves ordered playback revocation and release.

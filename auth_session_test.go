@@ -16,10 +16,10 @@ import (
 	"time"
 
 	protobuf "github.com/aperturerobotics/protobuf-go-lite"
-	protocol "github.com/paralin/go-steam/protocol"
-	steampb "github.com/paralin/go-steam/protocol/protobuf"
-	unified "github.com/paralin/go-steam/protocol/protobuf/unified"
-	steamlang "github.com/paralin/go-steam/protocol/steamlang"
+	protocol "github.com/marceloarc/go-steam/protocol"
+	steampb "github.com/marceloarc/go-steam/protocol/protobuf"
+	unified "github.com/marceloarc/go-steam/protocol/protobuf/unified"
+	steamlang "github.com/marceloarc/go-steam/protocol/steamlang"
 )
 
 // TestLogOnWithAccessTokenWritesCMAccessToken keeps passwords out of token-based logon.

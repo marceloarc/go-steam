@@ -13,9 +13,9 @@ import (
 	"time"
 
 	"github.com/gorilla/websocket"
-	protocol "github.com/paralin/go-steam/protocol"
-	steampb "github.com/paralin/go-steam/protocol/protobuf"
-	steamlang "github.com/paralin/go-steam/protocol/steamlang"
+	protocol "github.com/marceloarc/go-steam/protocol"
+	steampb "github.com/marceloarc/go-steam/protocol/protobuf"
+	steamlang "github.com/marceloarc/go-steam/protocol/steamlang"
 )
 
 func TestSteamWebSocketURL(t *testing.T) {

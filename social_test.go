@@ -5,11 +5,11 @@ import (
 	"testing"
 
 	protobuf "github.com/aperturerobotics/protobuf-go-lite"
-	"github.com/paralin/go-steam/protocol"
-	steampb "github.com/paralin/go-steam/protocol/protobuf"
-	"github.com/paralin/go-steam/protocol/steamlang"
-	"github.com/paralin/go-steam/socialcache"
-	"github.com/paralin/go-steam/steamid"
+	"github.com/marceloarc/go-steam/protocol"
+	steampb "github.com/marceloarc/go-steam/protocol/protobuf"
+	"github.com/marceloarc/go-steam/protocol/steamlang"
+	"github.com/marceloarc/go-steam/socialcache"
+	"github.com/marceloarc/go-steam/steamid"
 )
 
 func TestHandleClanStatePreservesCachedFields(t *testing.T) {

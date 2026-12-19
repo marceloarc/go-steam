@@ -11,8 +11,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/paralin/go-steam/steamid"
-	"github.com/paralin/go-steam/web"
+	"github.com/marceloarc/go-steam/steamid"
+	"github.com/marceloarc/go-steam/web"
 )
 
 // newClient serves bounded local requests through the public client contract.

@@ -4,8 +4,8 @@ import (
 	"encoding/json"
 	"strconv"
 
-	"github.com/paralin/go-steam/jsont"
-	"github.com/paralin/go-steam/steamid"
+	"github.com/marceloarc/go-steam/jsont"
+	"github.com/marceloarc/go-steam/steamid"
 )
 
 type Status struct {

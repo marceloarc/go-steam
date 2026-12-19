@@ -1,6 +1,6 @@
 # Steam Web API
 
-`github.com/paralin/go-steam/web` is an HTTP client for Valve's Steam Web API.
+`github.com/marceloarc/go-steam/web` is an HTTP client for Valve's Steam Web API.
 It does not open a Steam network connection or require a running Steam client.
 
 ```go

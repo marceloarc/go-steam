@@ -9,7 +9,7 @@ import (
 	"time"
 
 	"github.com/gorilla/websocket"
-	. "github.com/paralin/go-steam/protocol"
+	. "github.com/marceloarc/go-steam/protocol"
 	"github.com/pkg/errors"
 )
 

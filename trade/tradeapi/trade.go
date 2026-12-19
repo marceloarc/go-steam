@@ -13,10 +13,10 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/paralin/go-steam/community"
-	"github.com/paralin/go-steam/economy/inventory"
-	"github.com/paralin/go-steam/netutil"
-	"github.com/paralin/go-steam/steamid"
+	"github.com/marceloarc/go-steam/community"
+	"github.com/marceloarc/go-steam/economy/inventory"
+	"github.com/marceloarc/go-steam/netutil"
+	"github.com/marceloarc/go-steam/steamid"
 )
 
 const tradeUrl = "https://steamcommunity.com/trade/%d/"

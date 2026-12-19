@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"regexp"
 
-	"github.com/paralin/go-steam/economy/inventory"
+	"github.com/marceloarc/go-steam/economy/inventory"
 )
 
 type TradeReceiptItem struct {

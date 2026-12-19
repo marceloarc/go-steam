@@ -1,6 +1,6 @@
 # Steam for Go
 
-[![Go Reference](https://pkg.go.dev/badge/github.com/paralin/go-steam.svg)](https://pkg.go.dev/github.com/paralin/go-steam)
+[![Go Reference](https://pkg.go.dev/badge/github.com/marceloarc/go-steam.svg)](https://pkg.go.dev/github.com/marceloarc/go-steam)
 
 **go-steam** connects Go programs to the Steam network, game coordinators,
 Steam Community, and the Steam Web API. It runs without the Steam desktop
@@ -10,7 +10,7 @@ not required.
 ## Installation
 
 ```sh
-go get github.com/paralin/go-steam
+go get github.com/marceloarc/go-steam
 ```
 
 Use the Go version declared in [go.mod](./go.mod).
@@ -19,7 +19,7 @@ Use the Go version declared in [go.mod](./go.mod).
 
 | Package | Purpose |
 | --- | --- |
-| [`steam`](https://pkg.go.dev/github.com/paralin/go-steam) | Steam connections, authentication, friends, chat, presence, product info (PICS), and GC transport |
+| [`steam`](https://pkg.go.dev/github.com/marceloarc/go-steam) | Steam connections, authentication, friends, chat, presence, product info (PICS), and GC transport |
 | [`keyvalues`](./keyvalues) | Valve's text KeyValues format, as in product info and app manifests |
 | [`gsbot`](./gsbot) | Bot lifecycle helpers and an [example bot](./gsbot/gsbot) |
 | [`web`](./web) | Context-aware Steam Web API client, profiles, applications, inventories, schemas, and trade offers |
@@ -29,8 +29,8 @@ Use the Go version declared in [go.mod](./go.mod).
 | [`economy/inventory`](./economy/inventory) | Steam Community inventories |
 | [`tf2`](./tf2) | Team Fortress 2 game-coordinator operations |
 
-Game-coordinator clients for [Deadlock](https://github.com/paralin/go-deadlock)
-and [Dota 2](https://github.com/paralin/go-dota2) build on the Steam connection.
+Game-coordinator clients for [Deadlock](https://github.com/marceloarc/go-deadlock)
+and [Dota 2](https://github.com/marceloarc/go-dota2) build on the Steam connection.
 The `web` packages use HTTP and an API key independently of that connection.
 
 ## Steam Web API

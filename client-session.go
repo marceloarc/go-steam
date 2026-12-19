@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/paralin/go-steam/protocol"
+	"github.com/marceloarc/go-steam/protocol"
 )
 
 // clientSession is guarded transport state for one Client connection.

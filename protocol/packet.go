@@ -6,7 +6,7 @@ import (
 	"fmt"
 
 	protobuf "github.com/aperturerobotics/protobuf-go-lite"
-	. "github.com/paralin/go-steam/protocol/steamlang"
+	. "github.com/marceloarc/go-steam/protocol/steamlang"
 )
 
 // TODO: Headers are always deserialized twice.

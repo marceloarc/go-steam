@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"testing"
 
-	"github.com/paralin/go-steam/protocol/protobuf"
+	"github.com/marceloarc/go-steam/protocol/protobuf"
 )
 
 // TestProtobufPacket preserves GC job correlation and replaces reused message data.

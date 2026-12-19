@@ -10,10 +10,10 @@ import (
 	"strconv"
 	"sync/atomic"
 
-	"github.com/paralin/go-steam/cryptoutil"
-	. "github.com/paralin/go-steam/protocol"
-	. "github.com/paralin/go-steam/protocol/protobuf"
-	. "github.com/paralin/go-steam/protocol/steamlang"
+	"github.com/marceloarc/go-steam/cryptoutil"
+	. "github.com/marceloarc/go-steam/protocol"
+	. "github.com/marceloarc/go-steam/protocol/protobuf"
+	. "github.com/marceloarc/go-steam/protocol/steamlang"
 )
 
 type Web struct {

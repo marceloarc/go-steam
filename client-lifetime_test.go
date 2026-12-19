@@ -7,10 +7,10 @@ import (
 	"testing"
 	"time"
 
-	"github.com/paralin/go-steam/netutil"
-	"github.com/paralin/go-steam/protocol"
-	"github.com/paralin/go-steam/protocol/protobuf"
-	"github.com/paralin/go-steam/protocol/steamlang"
+	"github.com/marceloarc/go-steam/netutil"
+	"github.com/marceloarc/go-steam/protocol"
+	"github.com/marceloarc/go-steam/protocol/protobuf"
+	"github.com/marceloarc/go-steam/protocol/steamlang"
 )
 
 // stalledConnection keeps a write blocked until its socket is closed.

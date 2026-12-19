@@ -23,9 +23,9 @@ import (
 	"time"
 
 	"github.com/davecgh/go-spew/spew"
-	"github.com/paralin/go-steam"
-	"github.com/paralin/go-steam/netutil"
-	"github.com/paralin/go-steam/protocol"
+	"github.com/marceloarc/go-steam"
+	"github.com/marceloarc/go-steam/netutil"
+	"github.com/marceloarc/go-steam/protocol"
 )
 
 // Base structure holding common data among GsBot modules.

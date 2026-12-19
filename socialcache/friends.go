@@ -4,8 +4,8 @@ import (
 	"errors"
 	"sync"
 
-	. "github.com/paralin/go-steam/protocol/steamlang"
-	"github.com/paralin/go-steam/steamid"
+	. "github.com/marceloarc/go-steam/protocol/steamlang"
+	"github.com/marceloarc/go-steam/steamid"
 )
 
 // FriendsList is a thread safe map

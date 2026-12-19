@@ -5,10 +5,10 @@ import (
 	"sync"
 
 	protobuf "github.com/aperturerobotics/protobuf-go-lite"
-	"github.com/paralin/go-steam/keyvalues"
-	. "github.com/paralin/go-steam/protocol"
-	. "github.com/paralin/go-steam/protocol/protobuf"
-	. "github.com/paralin/go-steam/protocol/steamlang"
+	"github.com/marceloarc/go-steam/keyvalues"
+	. "github.com/marceloarc/go-steam/protocol"
+	. "github.com/marceloarc/go-steam/protocol/protobuf"
+	. "github.com/marceloarc/go-steam/protocol/steamlang"
 	"github.com/pkg/errors"
 )
 

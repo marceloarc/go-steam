@@ -1,9 +1,9 @@
 package steam
 
 import (
-	. "github.com/paralin/go-steam/protocol"
-	. "github.com/paralin/go-steam/protocol/protobuf"
-	. "github.com/paralin/go-steam/protocol/steamlang"
+	. "github.com/marceloarc/go-steam/protocol"
+	. "github.com/marceloarc/go-steam/protocol/protobuf"
+	. "github.com/marceloarc/go-steam/protocol/steamlang"
 )
 
 // Trading negotiates Steam trade sessions over the client transport.

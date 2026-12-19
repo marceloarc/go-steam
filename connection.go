@@ -11,8 +11,8 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/paralin/go-steam/cryptoutil"
-	. "github.com/paralin/go-steam/protocol"
+	"github.com/marceloarc/go-steam/cryptoutil"
+	. "github.com/marceloarc/go-steam/protocol"
 	"github.com/pkg/errors"
 )
 

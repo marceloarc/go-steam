@@ -7,7 +7,7 @@ import (
 	"slices"
 	"strconv"
 
-	"github.com/paralin/go-steam/steamid"
+	"github.com/marceloarc/go-steam/steamid"
 	"github.com/pkg/errors"
 )
 
